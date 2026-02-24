@@ -1,6 +1,6 @@
-# 🧠 EDA for Candidate Recruitment
+#Multi-Modal Recruitment Analytics System
 
-## 📘 1. Introduction & Objective
+##  1. Introduction & Objective
 
 This project performs a **comprehensive Exploratory Data Analysis (EDA)** on a multi-modal dataset collected from **video introductions of 10 candidates**.
 Each candidate’s data captures three synchronized behavioral dimensions — **speech**, **facial emotion**, and **eye gaze** — to evaluate their **emotional stability**, **communication skills**, and **engagement**.
@@ -13,7 +13,7 @@ The **primary objective** of this analysis is to:
 
 ---
 
-## 📂 2. Dataset Description
+##  2. Dataset Description
 
 Each candidate’s data is stored in **four CSV files**, representing distinct information streams:
 
@@ -26,7 +26,7 @@ Each candidate’s data is stored in **four CSV files**, representing distinct i
 
 ---
 
-## ⚙️ 3. Project Workflow & Methodology
+##  3. Project Workflow & Methodology
 
 The workflow is divided into **three major stages**, each implemented in separate Jupyter notebooks.
 
@@ -34,7 +34,7 @@ The workflow is divided into **three major stages**, each implemented in separat
 
 ### **Stage 1: Data Preprocessing**
 
-📄 *Notebook: `Data Preprocessing.ipynb`*
+ *Notebook: `Data Preprocessing.ipynb`*
 
 Before any analysis, all datasets undergo rigorous cleaning and validation.
 
@@ -52,7 +52,7 @@ Before any analysis, all datasets undergo rigorous cleaning and validation.
 
 ### **Stage 2: Univariate Analysis**
 
-📄 *Notebooks: `emotion.ipynb`, `gaze.ipynb`, `transcript.ipynb`*
+ *Notebooks: `emotion.ipynb`, `gaze.ipynb`, `transcript.ipynb`*
 
 In this stage, each data stream is analyzed **independently** to understand its individual characteristics.
 
@@ -76,7 +76,7 @@ In this stage, each data stream is analyzed **independently** to understand its 
 
 ### **Stage 3: Integrated Multi-Modal Analysis**
 
-📄 *Notebook: `Further Analysis.ipynb`*
+ *Notebook: `Further Analysis.ipynb`*
 
 This is the **core stage** where all three data streams — emotion, gaze, and transcript — are synchronized and analyzed together.
 
@@ -91,12 +91,12 @@ A precise mapping is implemented to align sentence-level transcripts with frame-
 
 This ensures all datasets are perfectly aligned in time, allowing integrated analysis at the sentence level.
 
-#### 🧩 Feature Engineering & Aggregation
+####  Feature Engineering & Aggregation
 
 * The most frequent **dominant emotion** and **dominant speech attribute** for each candidate are computed using `collections.Counter`.
 * **Average gaze** per sentence is calculated to measure focus and engagement consistency.
 
-#### 📊 Key Visualizations
+#### Key Visualizations
 
 The final notebook generates combined insights through:
 
@@ -106,7 +106,7 @@ The final notebook generates combined insights through:
 
 ---
 
-## 🧾 4. Conclusions & Recommendations
+##  4. Conclusions & Recommendations
 
 The integrated multi-modal analysis reveals that each candidate exhibits a unique communication-emotion profile. Based on emotional consistency, speech confidence, and engagement metrics, **Candidates 2 and 4** emerge as the top performers.
 
@@ -130,12 +130,12 @@ The integrated multi-modal analysis reveals that each candidate exhibits a uniqu
   * *(neutral, hesitant)* — 4 occurrences
   * *(neutral, confident)* — 4 occurrences
 
-➡️ **Final Recommendation:**
+ **Final Recommendation:**
 Candidates **2 and 4** are ideal recruitment choices as they show the highest frequency of positive, confident, and enthusiastic communication cues.
 
 ---
 
-## 🧰 5. Tools & Libraries
+## 5. Tools & Libraries
 
 | Library                   | Purpose                                              |
 | ------------------------- | ---------------------------------------------------- |
@@ -147,7 +147,7 @@ Candidates **2 and 4** are ideal recruitment choices as they show the highest fr
 
 ---
 
-## 🧩 6. Summary
+## 6. Summary
 
 This project demonstrates a **multi-modal analytical approach** to candidate evaluation, combining visual, verbal, and behavioral cues. The methodology can be extended to various domains such as **AI-driven recruitment**, **presentation skill assessment**, and **psychometric analysis**.
 
